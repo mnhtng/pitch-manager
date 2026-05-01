@@ -2,6 +2,14 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+```sh
+1. npm install -g eas-cli # (nếu chưa có)
+2. npx create-expo-app@latest --template default@sdk-55 # (xem update trên docs)
+# Vào folder dự án
+3. npx eas-cli@latest login -b
+4. npx eas-cli@latest init
+```
+
 ## Get started
 
 1. Install dependencies

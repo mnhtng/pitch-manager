@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5901fb4d-2e89-46d3-a89f-8a66778ab1bf"
+      }
+    },
+    "owner": "mnhtng"
   }
 }
