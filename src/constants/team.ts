@@ -1,0 +1,22 @@
+export const TEAMS = [
+    { id: '1', name: 'Crimson Lions', members: 11 },
+    { id: '2', name: 'Golden Dragons', members: 9 },
+    { id: '3', name: 'Shadow Tigers', members: 15 },
+    { id: '4', name: 'Urban Warriors', members: 8 },
+    { id: '5', name: 'Phoenix United', members: 12 },
+    { id: '6', name: 'Storm Breakers', members: 10 },
+    { id: '7', name: 'Blaze Force', members: 14 },
+    { id: '8', name: 'Thunder Strikers', members: 7 },
+    { id: '9', name: 'Iron Titans', members: 13 },
+    { id: '10', name: 'Eagle Squad', members: 11 },
+    { id: '11', name: 'Rapid Wolves', members: 9 },
+    { id: '12', name: 'Night Raiders', members: 15 },
+    { id: '13', name: 'Fury United', members: 8 },
+    { id: '14', name: 'White Dragons', members: 12 },
+    { id: '15', name: 'Sky Hunters', members: 10 },
+    { id: '16', name: 'Black Falcons', members: 14 },
+    { id: '17', name: 'Sniper FC', members: 7 },
+    { id: '18', name: 'Dark Wolves', members: 13 },
+    { id: '19', name: 'Speed Demons', members: 11 },
+    { id: '20', name: 'Ghost Riders', members: 9 }
+]
